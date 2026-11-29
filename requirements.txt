@@ -9,4 +9,4 @@ boto3==1.38.37
 gunicorn==25.1.0
 Pillow==11.2.1
 resend==2.7.0
-sentry-sdk[flask]
+sentry-sdk[flask]<3
